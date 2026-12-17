@@ -1,5 +1,6 @@
 workspace/*
 .agent_history
+EVENT_LOG.md
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
