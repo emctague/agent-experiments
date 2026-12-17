@@ -4,7 +4,7 @@ system_tools.py - AI tools for interacting with the host system.
 import os
 import subprocess
 
-import lib.ai as ai
+from lib import ai
 
 
 def make_local_execute(model: str, cwd: str):
